@@ -1,0 +1,6 @@
+Max dimension vector (dim=10, length=1803.5778): Vector([-255.0, -494.0, -266.0, -840.0, 171.0, 902.0, -554.0, 691.0, -735.0, 3.0])
+Max length vector (length=2224.2785, dim=8): Vector([-652.0, 74.0, -708.0, -706.0, -875.0, -994.0, 935.0, 943.0])
+Average length: 1276.6877
+Vectors above average length: 4
+Max max-component vector (max=943.0): Vector([-652.0, 74.0, -708.0, -706.0, -875.0, -994.0, 935.0, 943.0])
+Min min-component vector (min=-994.0): Vector([-652.0, 74.0, -708.0, -706.0, -875.0, -994.0, 935.0, 943.0])
