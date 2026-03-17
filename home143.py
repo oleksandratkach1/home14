@@ -126,12 +126,12 @@ def main():
 
     # Гості
     guests = [
-        Guest("Alice",   date(2024, 3, 1),  date(2024, 3,  5),  300.0),
-        Guest("Bob",     date(2024, 3, 3),  date(2024, 3,  8),  500.0),
-        Guest("Charlie", date(2024, 3, 1),  date(2024, 3, 10),  900.0),
+        Guest("Sasha",   date(2024, 3, 1),  date(2024, 3,  5),  300.0),
+        Guest("Kevin",     date(2024, 3, 3),  date(2024, 3,  8),  500.0),
+        Guest("Sofia", date(2024, 3, 1),  date(2024, 3, 10),  900.0),
         Guest("Diana",   date(2024, 3, 5),  date(2024, 3,  7),  200.0),
-        Guest("Eve",     date(2024, 3, 1),  date(2024, 3,  3),  150.0),
-        Guest("Frank",   date(2024, 3, 10), date(2024, 3, 15),  400.0),
+        Guest("Maria",     date(2024, 3, 1),  date(2024, 3,  3),  150.0),
+        Guest("Steve",   date(2024, 3, 10), date(2024, 3, 15),  400.0),
     ]
 
     print("=" * 55)
@@ -165,7 +165,7 @@ def main():
           f"{hotel.revenue(p_start, p_end):.2f}")
 
     # f) Пошук гостя
-    search_name = "Alice"
+    search_name = "Sasha"
     found = hotel.find_guest(search_name, p_start, p_end)
     print(f"\n  f) Пошук '{search_name}' у березні:")
     if found:
